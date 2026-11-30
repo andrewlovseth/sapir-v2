@@ -26,6 +26,7 @@ article.dropcap {
     & > * {
         font-size: var(--type-size-400);
         line-height: 1.75em;
+        text-wrap: pretty;
 
         @include tablet {
             font-size: var(--type-size-300);

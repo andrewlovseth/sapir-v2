@@ -152,8 +152,10 @@
 }
 
 // Home page styles
-body.page-template-home {
-    [class*="site-theme-volume-"] {
+// The site-theme class sits on <body> itself, so this must be a compound selector
+// (a descendant selector never matches; regressed in the Jan 2026 consolidation).
+body.page-template-home[class*="site-theme-volume-"] {
+    & {
         // Latest issue section
         .latest .latest-issue,
         .latest .latest-issue::before {

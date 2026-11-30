@@ -5317,6 +5317,7 @@ body.single-post article.dropcap .article-body > p:first-child .first-letter, bo
 
 body.single-post .article-body > * {
   font-size: var(--type-size-400);
+  text-wrap: pretty;
   line-height: 1.75em;
 }
 
@@ -6384,71 +6385,71 @@ body.single-letters .letter .back a:before {
   text-shadow: none;
 }
 
-body.page-template-home [class*="site-theme-volume-"] .latest .latest-issue, body.page-template-home [class*="site-theme-volume-"] .latest .latest-issue:before {
+body.page-template-home[class*="site-theme-volume-"] .latest .latest-issue, body.page-template-home[class*="site-theme-volume-"] .latest .latest-issue:before {
   border-color: var(--vol-latest-border);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .latest .latest-issue .ornament path {
+body.page-template-home[class*="site-theme-volume-"] .latest .latest-issue .ornament path {
   fill: var(--vol-ornament-fill);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .explore__sections-link a .label:after, body.page-template-home [class*="site-theme-volume-"] .explore__topics-list a:after {
+body.page-template-home[class*="site-theme-volume-"] .explore__sections-link a .label:after, body.page-template-home[class*="site-theme-volume-"] .explore__topics-list a:after {
   background: var(--vol-explore-underline);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .most-read, body.page-template-home [class*="site-theme-volume-"] .most-read:before {
+body.page-template-home[class*="site-theme-volume-"] .most-read, body.page-template-home[class*="site-theme-volume-"] .most-read:before {
   border-color: var(--vol-most-read-color);
   color: var(--vol-most-read-text, var(--vol-most-read-color));
 }
 
-body.page-template-home [class*="site-theme-volume-"] .most-read .teaser__title-link {
+body.page-template-home[class*="site-theme-volume-"] .most-read .teaser__title-link {
   color: var(--vol-most-read-text, var(--vol-most-read-color));
   transition: all .3s;
 }
 
-body.page-template-home [class*="site-theme-volume-"] .most-read .teaser__title-link:hover, body.page-template-home [class*="site-theme-volume-"] .most-read .teaser__author-name {
+body.page-template-home[class*="site-theme-volume-"] .most-read .teaser__title-link:hover, body.page-template-home[class*="site-theme-volume-"] .most-read .teaser__author-name {
   color: var(--vol-most-read-text, var(--vol-most-read-color));
 }
 
-body.page-template-home [class*="site-theme-volume-"] .most-read .teaser__author-name:hover:after {
+body.page-template-home[class*="site-theme-volume-"] .most-read .teaser__author-name:hover:after {
   background: var(--vol-most-read-author-hover);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .quote__header .section-title {
+body.page-template-home[class*="site-theme-volume-"] .quote__header .section-title {
   color: var(--vol-quote-title);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .quote blockquote {
+body.page-template-home[class*="site-theme-volume-"] .quote blockquote {
   background: var(--vol-quote-bg);
   color: var(--vol-quote-text);
   border: 1px solid var(--vol-quote-border, var(--vol-quote-bg));
 }
 
-body.page-template-home [class*="site-theme-volume-"] .quote blockquote:before, body.page-template-home [class*="site-theme-volume-"] .quote blockquote:after {
+body.page-template-home[class*="site-theme-volume-"] .quote blockquote:before, body.page-template-home[class*="site-theme-volume-"] .quote blockquote:after {
   color: var(--vol-quote-marks);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .quote a:hover blockquote:before, body.page-template-home [class*="site-theme-volume-"] .quote a:hover blockquote:after, body.page-template-home [class*="site-theme-volume-"] .quote a:hover blockquote {
+body.page-template-home[class*="site-theme-volume-"] .quote a:hover blockquote:before, body.page-template-home[class*="site-theme-volume-"] .quote a:hover blockquote:after, body.page-template-home[class*="site-theme-volume-"] .quote a:hover blockquote {
   color: var(--vol-quote-hover);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .cta .btn {
+body.page-template-home[class*="site-theme-volume-"] .cta .btn {
   border-color: var(--vol-cta-home-border, var(--vol-cta-border));
   color: var(--vol-cta-home-text, var(--vol-cta-text));
 }
 
-body.page-template-home [class*="site-theme-volume-"] .cta .btn:hover {
+body.page-template-home[class*="site-theme-volume-"] .cta .btn:hover {
   background-color: var(--vol-cta-hover-bg);
   border-color: var(--vol-cta-hover-bg);
   color: var(--color-white);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .site-footer {
+body.page-template-home[class*="site-theme-volume-"] .site-footer {
   background: var(--vol-footer-bg);
   color: var(--color-tan);
 }
 
-body.page-template-home [class*="site-theme-volume-"] .site-footer a {
+body.page-template-home[class*="site-theme-volume-"] .site-footer a {
   color: var(--color-tan);
 }
 
@@ -7984,6 +7985,52 @@ body.page-template-home.site-theme-volume-fourteen .most-read .teaser__author-li
 
 .site-theme-volume-twenty-two .newsletter__wrapper, .issue-theme-volume-twenty-two .newsletter__wrapper, .site-theme-volume-twenty-two .newsletter .slim-line-imge-content, .issue-theme-volume-twenty-two .newsletter .slim-line-imge-content {
   background: var(--vol-seafoam);
+}
+
+.site-theme-volume-twenty-three, .issue-theme-volume-twenty-three {
+  --vol-brick: #cf7357;
+  --vol-brick-50: #cf735780;
+  --vol-pale-blue: #dfe9ed;
+  --vol-medium-blue: #6fa4d2;
+  --vol-navy: #3a4f65;
+  --vol-navy-dark: #2e3f51;
+  --vol-navy-50: #3a4f6580;
+  --vol-newsletter-bg: var(--vol-navy);
+  --vol-newsletter-bg-hover: var(--vol-navy-dark);
+  --vol-epigraph-color: var(--vol-brick);
+  --vol-star-fill: var(--vol-medium-blue);
+  --vol-ornament-fill: var(--vol-medium-blue);
+  --vol-pullquote-text: var(--vol-medium-blue);
+  --vol-link-hover: var(--vol-brick);
+  --vol-author-underline: var(--vol-brick);
+  --vol-cta-border: var(--vol-navy);
+  --vol-cta-text: var(--vol-navy);
+  --vol-cta-hover-bg: var(--vol-navy);
+  --vol-cta-home-border: var(--vol-pale-blue);
+  --vol-cta-home-text: var(--vol-pale-blue);
+  --vol-selection-bg: var(--vol-pale-blue);
+  --vol-latest-border: var(--vol-pale-blue);
+  --vol-explore-underline: var(--vol-navy-50);
+  --vol-most-read-color: var(--vol-brick);
+  --vol-most-read-text: var(--vol-brick);
+  --vol-most-read-author-hover: var(--vol-brick-50);
+  --vol-quote-title: var(--vol-navy);
+  --vol-quote-bg: var(--vol-pale-blue);
+  --vol-quote-text: var(--vol-navy);
+  --vol-quote-marks: var(--vol-navy);
+  --vol-quote-hover: var(--vol-brick);
+  --vol-footer-bg: var(--vol-navy);
+  --vol-author-border-hover: var(--vol-brick-50);
+  --vol-article-star-fill: var(--vol-brick);
+  --vol-article-btn-border: var(--vol-pale-blue);
+  --vol-article-btn-text: var(--vol-navy);
+  --vol-article-btn-hover-bg: var(--vol-pale-blue);
+  --vol-contents-header: var(--vol-navy);
+  --vol-coming-soon: var(--vol-navy);
+}
+
+.site-theme-volume-twenty-three .newsletter__wrapper, .issue-theme-volume-twenty-three .newsletter__wrapper, .site-theme-volume-twenty-three .newsletter .slim-line-imge-content, .issue-theme-volume-twenty-three .newsletter .slim-line-imge-content {
+  background: var(--vol-pale-blue);
 }
 
 @media print {

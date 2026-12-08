@@ -80,7 +80,11 @@
 
         // Hide SMS links on non-mobile or devices without SMS
         const smsLinks = document.querySelectorAll(".share-link__sms");
-        if (navigator.userAgent.match(/(iPhone|iPod|iPad|Android)/) || !navigator.maxTouchPoints) {
+        // (iPadOS reports a Mac user agent, so treat a touch "Mac" as a phone/tablet too.)
+        const canSms =
+            /(iPhone|iPod|iPad|Android)/.test(navigator.userAgent) ||
+            (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+        if (!canSms) {
             smsLinks.forEach((link) => (link.style.display = "none"));
         }
 

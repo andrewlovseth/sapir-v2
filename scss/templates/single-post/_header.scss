@@ -329,4 +329,13 @@
             }
         }
     }
+
+    // A pre-article note already adds space above, so halve the gap
+    .pre-article-note + .date-published {
+        padding-top: 1.5rem;
+
+        @include desktop-small {
+            padding-top: 3rem;
+        }
+    }
 }

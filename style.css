@@ -8016,8 +8016,6 @@ body.page-template-home.site-theme-volume-fourteen .most-read .teaser__author-li
   --vol-cta-border: var(--vol-navy);
   --vol-cta-text: var(--vol-navy);
   --vol-cta-hover-bg: var(--vol-navy);
-  --vol-cta-home-border: var(--vol-pale-blue);
-  --vol-cta-home-text: var(--vol-pale-blue);
   --vol-selection-bg: var(--vol-pale-blue);
   --vol-latest-border: var(--vol-pale-blue);
   --vol-explore-underline: var(--vol-navy-50);
@@ -8032,9 +8030,9 @@ body.page-template-home.site-theme-volume-fourteen .most-read .teaser__author-li
   --vol-footer-bg: var(--vol-navy);
   --vol-author-border-hover: var(--vol-brick-50);
   --vol-article-star-fill: var(--vol-brick);
-  --vol-article-btn-border: var(--vol-pale-blue);
+  --vol-article-btn-border: var(--vol-navy);
   --vol-article-btn-text: var(--vol-navy);
-  --vol-article-btn-hover-bg: var(--vol-pale-blue);
+  --vol-article-btn-hover-bg: var(--vol-navy);
   --vol-contents-header: var(--vol-navy);
   --vol-coming-soon: var(--vol-navy);
 }

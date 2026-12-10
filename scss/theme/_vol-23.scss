@@ -40,10 +40,6 @@
     --vol-cta-text: var(--vol-navy);
     --vol-cta-hover-bg: var(--vol-navy);
 
-    // Buttons (homepage override — pale blue for "Read it now")
-    --vol-cta-home-border: var(--vol-pale-blue);
-    --vol-cta-home-text: var(--vol-pale-blue);
-
     // Selection
     --vol-selection-bg: var(--vol-pale-blue);
 
@@ -68,12 +64,12 @@
     // Footer (navy, cream text)
     --vol-footer-bg: var(--vol-navy);
 
-    // Article Page (brick end star; pale blue end-of-piece boxes, navy text)
+    // Article Page (brick end star; navy end-of-piece buttons, navy fill on hover)
     --vol-author-border-hover: var(--vol-brick-50);
     --vol-article-star-fill: var(--vol-brick);
-    --vol-article-btn-border: var(--vol-pale-blue);
+    --vol-article-btn-border: var(--vol-navy);
     --vol-article-btn-text: var(--vol-navy);
-    --vol-article-btn-hover-bg: var(--vol-pale-blue);
+    --vol-article-btn-hover-bg: var(--vol-navy);
 
     // Issue Page
     --vol-contents-header: var(--vol-navy);
